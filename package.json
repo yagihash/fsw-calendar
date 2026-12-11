@@ -5,7 +5,7 @@
   "engines": {
     "node": "26.13.1"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "start": "tsx ./cmd/run/main.ts",
     "test": "vitest run",
