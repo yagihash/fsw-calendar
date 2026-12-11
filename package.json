@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@slack/webhook": "8.0.2",
+    "@slack/webhook": "8.1.1",
     "googleapis": "189.0.0",
     "tsx": "4.23.15"
   },
