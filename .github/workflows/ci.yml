@@ -72,7 +72,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: yagihash/actions/check-actions-security@v0.3.0
+      - uses: yagihash/actions/check-actions-security@v0.4.0
 
   actions-lock:
     needs: changes
@@ -144,7 +144,7 @@ jobs:
     timeout-minutes: 5
     permissions: {}
     steps:
-      - uses: yagihash/actions/ci-ok@v0.3.0
+      - uses: yagihash/actions/ci-ok@v0.4.0
         with:
           needs: ${{ toJSON(needs) }}
           filter-job: changes
