@@ -170,8 +170,8 @@ importers:
         specifier: 8.0.2
         version: 8.0.2
       googleapis:
-        specifier: 189.0.0
-        version: 189.0.0
+        specifier: 191.0.0
+        version: 191.0.0
       tsx:
         specifier: 4.23.15
         version: 4.23.15
@@ -776,8 +776,8 @@ packages:
     resolution: {integrity: sha512-wtv/e7JYgmtpIPcSez2EFD/Wx49DPsRX2rj15D7hTwc7tDsP82dcwoX/I4+zE38mu6S9PcghizzzADLf+ZMunA==}
     engines: {node: '>=22'}
 
-  googleapis@189.0.0:
-    resolution: {integrity: sha512-TmFQmaLNcY/aaGNC9wZW9GvPueWB/fdNmt6eNFLKo5nrAxod4OAnvQNRxZuGO8iKObie5g3iLJloHQ8iiiIlvA==}
+  googleapis@191.0.0:
+    resolution: {integrity: sha512-Zf0oyCPWJAk3x0BWamOnlwp5BVNIaE2BNlxq0M4wNgCy0F6YbPj+8cl6xc7EdFsf/SKmO52S9Juo9jNahAuI1Q==}
     engines: {node: '>=22.0.0'}
 
   gopd@1.2.0:
@@ -1523,7 +1523,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  googleapis@189.0.0:
+  googleapis@191.0.0:
     dependencies:
       google-auth-library: 11.3.4
       googleapis-common: 9.3.1
