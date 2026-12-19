@@ -20,11 +20,6 @@ jobs:
     outputs:
       workflows: ${{ steps.filter.outputs.workflows }}
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
-        with:
-          enable-html-report: "false"
-          enable-attestation-artifact: "false"
-
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
@@ -63,11 +58,6 @@ jobs:
       attestations: read
 
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
-        with:
-          enable-html-report: "false"
-          enable-attestation-artifact: "false"
-
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
@@ -83,11 +73,6 @@ jobs:
       contents: read
 
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
-        with:
-          enable-html-report: "false"
-          enable-attestation-artifact: "false"
-
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
@@ -111,11 +96,6 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
-        with:
-          enable-html-report: "false"
-          enable-attestation-artifact: "false"
-
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
