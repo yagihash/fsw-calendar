@@ -14,7 +14,7 @@
   "dependencies": {
     "@slack/webhook": "8.1.1",
     "googleapis": "191.0.0",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
