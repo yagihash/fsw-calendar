@@ -1,5 +1,5 @@
 [tools]
-node = "26.15.0"
+node = "26.15.1"
 
 [tasks.setup]
 description = "依存関係のインストール"
