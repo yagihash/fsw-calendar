@@ -73,7 +73,7 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - uses: google-github-actions/auth@v3.0.0
+      - uses: google-github-actions/auth@v3.1.0
         with:
           workload_identity_provider: ${{ vars.WORKLOAD_IDENTITY_PROVIDER }}
           service_account: ${{ vars.SERVICE_ACCOUNT_EMAIL }}
